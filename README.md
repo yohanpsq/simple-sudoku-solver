@@ -16,5 +16,5 @@ gcc -o sudoku-solver main.c
 ```
 
 ## Input Format
-The input file should be a 9x9 grid of integers, where 0 represents an empty cell. 
+The input file should be a 9x9 grid of integers, where 0 represents an empty cell. An example file is provided.
 
